@@ -3,10 +3,22 @@
 <head>
 <meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><meta name="theme-color" content="#101827">
 <meta name="description" content="SmartWise — קונים חכם יותר. משווים מחירים, עוקבים וחוסכים.">
-<title>SmartWise — קונים חכם יותר</title><link rel="stylesheet" href="styles.css"><script src="app.js" defer></script>
+<title>SmartWise — קונים חכם יותר</title><link rel="stylesheet" href="styles.css"><script type="module" src="app.js"></script>
 </head>
 <body>
+<div class="auth-gate" id="auth-gate">
+  <div class="auth-panel">
+    <div class="brand auth-brand"><span class="brand-mark">S</span><span>Smart<span>Wise</span></span></div>
+    <span class="eyebrow">ברוכים הבאים ל-SmartWise</span>
+    <h1>קונים חכם יותר, מתחילים בהתחברות</h1>
+    <p>כדי להשתמש בעוזר הקניות ולשמור את ההעדפות שלך, יש להתחבר באמצעות חשבון Google.</p>
+    <button class="google-signin" id="google-signin" type="button"><span class="google-g">G</span> התחברות עם Google</button>
+    <p class="auth-error" id="auth-error" role="alert" hidden></p>
+    <small>ההתחברות מאובטחת באמצעות Google ו-Firebase.</small>
+  </div>
+</div>
 <header class="topbar">
+<div class="user-session" id="user-session" hidden><span id="user-name"></span><button id="sign-out" type="button">התנתקות</button></div>
 <a class="brand" href="#"><span class="brand-mark">S</span><span>Smart<span>Wise</span></span></a>
 <nav><a href="#compare">השוואת מחירים</a><a href="#features">מה אפשר לעשות</a><a href="#about">על SmartWise</a></nav>
 <a class="header-cta" href="#compare">מתחילים לחסוך ←</a>
